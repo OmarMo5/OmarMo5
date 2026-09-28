@@ -42,7 +42,7 @@ I'm **Omar Mokhtar Mohamed**, a passionate **Back-End Developer** specialized in
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 
-  <a href="https://omar-mokhtar-portfolio.vercel.app/">
+  <a href="https://omar-mo5tar.web.app/">
     <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
 </p>

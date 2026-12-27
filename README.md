@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com/?lines=Back-End+Developer;Laravel+Developer;RESTful+API+Specialist;Real-Time+Applications+Developer;React+%2B+Laravel+Integration;Always+Learning+New+Technologies&font=Fira%20Code&center=true&width=700&height=50&color=3B82F6&vCenter=true&pause=1000&size=24"/>
+    <img src="https://readme-typing-svg.demolab.com/?lines=Full-Stack+Developer;Laravel+Developer;RESTful+API+Specialist;Real-Time+Applications+Developer;React+%2B+Laravel+Integration;Always+Learning+New+Technologies&font=Fira%20Code&center=true&width=700&height=50&color=3B82F6&vCenter=true&pause=1000&size=24"/>
   </a>
 </p>
 
